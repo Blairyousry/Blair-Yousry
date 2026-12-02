@@ -1,0 +1,9 @@
+footer{align-items:center}
+.soc{display:flex;gap:12px}
+.soc a{width:42px;height:42px;border-radius:50%;border:1px solid var(--ln);display:grid;place-items:center;color:var(--mute);transition:color .3s,box-shadow .3s,border-color .3s,transform .3s}
+.soc svg{width:18px;height:18px}
+.soc a:hover{color:var(--ink);transform:translateY(-2px)}
+.soc .gh:hover{box-shadow:0 0 0 4px rgba(139,148,158,.28);border-color:rgba(139,148,158,.6)}
+.soc .li:hover{box-shadow:0 0 0 4px rgba(10,102,194,.26);border-color:rgba(10,102,194,.6)}
+.soc .wa:hover{box-shadow:0 0 0 4px rgba(37,211,102,.26);border-color:rgba(37,211,102,.6)}
+@media(max-width:700px){footer{flex-direction:column;gap:16px;text-align:center}}

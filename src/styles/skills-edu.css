@@ -1,0 +1,18 @@
+.tile{display:flex;align-items:center;gap:10px;padding:12px 14px}
+.lg-img{width:22px;height:22px;flex:none;object-fit:contain}
+.ti-ic{width:20px;height:20px;flex:none;color:var(--ac)}
+.ti-row{display:flex;justify-content:space-between;align-items:center;gap:22px;max-width:780px}
+.edu-logo{width:92px;height:60px;flex:none;object-fit:contain}
+.edu-logo.slot{display:grid;place-items:center;border:1px dashed var(--ln);border-radius:10px;font:500 10px 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.edu-card{max-width:860px;border:1px solid var(--ln);border-radius:18px;background:var(--card);padding:34px 38px}
+.edu-block h3{font:600 24px 'Space Grotesk';letter-spacing:-.02em}
+.edu-block p{color:var(--mute);max-width:600px}
+.edu-head{display:flex;justify-content:space-between;gap:26px;align-items:flex-start}
+.edu-sub{margin-top:4px}
+.edu-when{font:600 12px 'IBM Plex Mono',monospace;color:var(--ac);white-space:nowrap;margin-top:7px}
+.edu-block h4{font:600 14px 'Space Grotesk';margin:24px 0 8px}
+.edu-div{height:1px;background:var(--ln);margin:30px 0}
+.edu-depi-logo{width:130px;height:auto;flex:none;object-fit:contain}
+.edu-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.edu-tags span{font:500 12px 'IBM Plex Mono',monospace;border:1px solid var(--ln);border-radius:99px;padding:6px 13px;color:var(--mute)}
+@media (max-width:640px){.edu-card{padding:24px 20px}.edu-head{flex-direction:column}.edu-depi-logo{width:100px}}

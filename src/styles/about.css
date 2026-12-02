@@ -1,0 +1,13 @@
+.lan{position:relative;height:540px;display:flex;justify-content:center}
+.lan:before{content:"";position:absolute;top:-130px;left:50%;width:2px;height:190px;background:var(--ac)}
+.card{position:absolute;top:60px;width:250px;transform-origin:50% -50px;animation:sw 5s ease-in-out infinite alternate;-webkit-tap-highlight-color:transparent}
+.card:hover{animation-play-state:paused}
+@keyframes sw{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+.face{background:#f1eee6;color:#141414;border-radius:16px;padding:18px;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.face:before{content:"";display:block;width:46px;height:10px;border-radius:6px;background:#141414;margin:0 auto 14px}
+.ph{position:relative;aspect-ratio:1/1.1;border-radius:10px;background:#e2dccd;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 0;display:block}
+.face h4{font:700 22px 'Space Grotesk';letter-spacing:-.03em;margin-top:12px}
+.face p{font:500 11px 'IBM Plex Mono';letter-spacing:.1em;text-transform:uppercase;color:#6b6760}
+.bar{height:26px;margin-top:12px;background:repeating-linear-gradient(90deg,#141414 0 2px,transparent 2px 5px,#141414 5px 6px,transparent 6px 10px)}
+@media(max-width:860px){.win{position:relative;z-index:2}.lan{z-index:1}}
