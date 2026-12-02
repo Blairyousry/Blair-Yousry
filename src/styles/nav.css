@@ -1,6 +1,5 @@
 .lg{position:fixed;top:21px;left:4vw;z-index:35;display:flex;align-items:center;gap:10px;font:500 11px 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
-.lg i{width:16px;height:16px;background:var(--ink);clip-path:polygon(0 0,100% 50%,0 100%);display:inline-block}
-
+.lg i{display:inline-block;font:700 12px/1 'IBM Plex Mono',monospace;letter-spacing:-.05em;color:var(--ink)}.lg i:before{content:"</>"}
 /* Dynamic Island style navigation pill */
 .island{--ib:#161618;--it:#f1eee6;--ibd:rgba(241,238,230,.14);position:fixed;top:12px;left:0;right:0;margin:0 auto;width:max-content;max-width:94vw;z-index:40;display:flex;flex-direction:column;align-items:center;background:var(--ib);color:var(--it);border:1px solid var(--ibd);border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.28);padding:4px;font:500 10.5px 'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;animation:up .9s .2s both}
 .light .island{--ib:#141414;--ibd:rgba(0,0,0,.4);box-shadow:0 10px 26px rgba(20,20,20,.22)}
