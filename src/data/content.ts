@@ -1,7 +1,8 @@
 export const ABOUT = [
- 'I am Blair Yousry, a Mathematics Education student at Alexandria University with a strong passion for technology and continuous learning. I am currently enrolled in the Digital Egypt Pioneers Initiative (Software Testing track), building practical skills in software testing fundamentals, test design, and tools like Selenium, Postman, and Java.',
-  'Through self-learning, I have gained experience in Python, web development, digital marketing, and Microsoft Excel, while developing strong analytical and problem-solving abilities. With a solid foundation in logic and mathematics and a proactive mindset, I approach every task with curiosity and care.',
-  'I aim to grow as a software quality assurance professional and contribute effectively to tech-driven projects. I am open to learning opportunities, internships, and roles in software testing and QA.',
+ 
+'I am Blair Yousry, a Mathematics Education student at Alexandria University with a strong passion for technology and continuous learning. I build clean, fast websites with React, including real projects like a four-month team website for a tourism company.',
+'Through self-learning and courses, I have gained experience in Python, digital marketing, and Microsoft Excel alongside web development, and I am also exploring data analysis. I use AI tools to move faster while reviewing and testing everything they produce. Before tech, I worked in retail and social media, so I also understand customers, product photos, and content.',
+'I recently completed the Digital Egypt Pioneers Initiative, and I enjoy turning ideas into clean, working websites and content that people actually use.',
 ];
 export const CHIPS = ['Front-end', 'Testing', 'Problem solving', 'Continuous learning'];
 export const MARQUEE = ['Blair Yousry', 'Front-end', 'Junior Web Developer', 'Alexandria', 'React', 'Testing'];
@@ -34,7 +35,8 @@ export const EDUCATION = {
   },
   depi: {
     title: 'Digital Egypt Pioneers Initiative',
-    text: "Active participant in Egypt's national initiative to develop digital skills and promote technology innovation. Engaging in advanced training programs focused on software development, artificial intelligence, and digital transformation.",
+    
+text: "Completed Egypt's national initiative to develop digital skills and promote technology innovation, with advanced training programs focused on software development, artificial intelligence, and digital transformation.",
     tags: ['Software Development', 'Software Tester', 'Digital Transformation'],
   },
 };
